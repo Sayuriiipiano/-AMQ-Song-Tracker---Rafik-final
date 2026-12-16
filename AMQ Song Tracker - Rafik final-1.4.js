@@ -9,8 +9,8 @@
 // @grant        unsafeWindow
 // @connect      script.google.com
 // @connect      script.googleusercontent.com
-// @updateURL    https://raw.githubusercontent.com/Sayuriiipiano/-AMQ-Song-Tracker---Rafik-final/main/AMQ-Song-Tracker-Rafik-final.user.js
-// @downloadURL  https://raw.githubusercontent.com/Sayuriiipiano/-AMQ-Song-Tracker---Rafik-final/main/AMQ-Song-Tracker-Rafik-final.user.js
+// @updateURL    https://raw.githubusercontent.com/Sayuriiipiano/-AMQ-Song-Tracker---Rafik-final/main/AMQ%20Song%20Tracker%20-%20Rafik%20final-1.4.js
+// @downloadURL  https://raw.githubusercontent.com/Sayuriiipiano/-AMQ-Song-Tracker---Rafik-final/main/AMQ%20Song%20Tracker%20-%20Rafik%20final-1.4.js
 // ==/UserScript==
 (function () {
 
