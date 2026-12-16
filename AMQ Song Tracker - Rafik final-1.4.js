@@ -1,16 +1,16 @@
 // ==UserScript==
-// @name         AMQ-Song-Tracker-Rafik-final.user.js
+// @name         AMQ Song Tracker - Rafik final
 // @namespace    https://github.com/Sayuriiipiano
 // @version      1.4
-// @description  AMQ Song Tracker for Rafik
+// @description  AMQ Song Tracker for Rafik - Songs + CSL Data + Play History + Daily Stats + Typed/MC Stats + Exact Guess Time
 // @author       Sayuriiipiano
 // @match        https://animemusicquiz.com/*
 // @grant        GM_xmlhttpRequest
 // @grant        unsafeWindow
 // @connect      script.google.com
 // @connect      script.googleusercontent.com
-// @updateURL    https://raw.githubusercontent.com/Sayuriiipiano/-AMQ-Song-Tracker---Rafik-final/main/AMQ-Song-Tracker-Rafik-final.user.js
-// @downloadURL  https://raw.githubusercontent.com/Sayuriiipiano/-AMQ-Song-Tracker---Rafik-final/main/AMQ-Song-Tracker-Rafik-final.user.js
+// @updateURL    https://raw.githubusercontent.com/Sayuriiipiano/-AMQ-Song-Tracker---Rafik-final/main/AMQ%20Song%20Tracker%20-%20Rafik%20final-1.4.js
+// @downloadURL  https://raw.githubusercontent.com/Sayuriiipiano/-AMQ-Song-Tracker---Rafik-final/main/AMQ%20Song%20Tracker%20-%20Rafik%20final-1.4.js
 // ==/UserScript==
 (function () {
 
