@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         AMQ Song Tracker - Rafik final
+// @name         AMQ-Song-Tracker-Rafik-final.user.js
 // @namespace    https://github.com/Sayuriiipiano
 // @version      1.4
 // @description  AMQ Song Tracker for Rafik
